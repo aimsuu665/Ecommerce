@@ -1,5 +1,5 @@
-import 'package:e_commerce/views/product_page.dart';
 import 'package:flutter/material.dart';
+import 'views/product_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,11 +11,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      debugShowCheckedModeBanner: false, // optional: hides debug banner
+      title: 'Fructoso E-Commerce',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: ProductPage()
+      home: const ProductPage(),
     );
   }
 }
